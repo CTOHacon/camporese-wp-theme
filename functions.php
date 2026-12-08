@@ -8,7 +8,6 @@ use Hacon\ThemeCore\ThemeModules\ThemeAssetsLoader\ThemeAssetsLoader;
 use Hacon\ThemeCore\ThemeModules\BodyWidthCssComputedVariable\BodyWidthCssComputedVariable;
 use Hacon\ThemeCore\ThemeModules\DocumentScrollbarWidthCssVariable\DocumentScrollbarWidthCssVariable;
 use Hacon\ThemeCore\ThemeModules\FormOrdersPostType\FormOrdersPostType;
-use Hacon\ThemeCore\ThemeModules\InternalNavigationPrefetch\InternalNavigationPrefetch;
 use Hacon\ThemeCore\ThemeModules\PageAutoTableOfContetns\PageAutoTableOfContetns;
 use Hacon\ThemeCore\ThemeModules\PreventOnLoadCssTransitions\PreventOnLoadCssTransitions;
 use Hacon\ThemeCore\ThemeModules\ReCaptcha\ReCaptcha;
@@ -75,11 +74,6 @@ DocumentScrollbarWidthCssVariable::initModule();
  * Form Orders Post Type
  */
 FormOrdersPostType::initModule([]);
-
-/**
- * Internal Navigation Prefetch
- */
-InternalNavigationPrefetch::initModule();
 
 /**
  * Page Auto Table Of Contents
