@@ -154,3 +154,5 @@ theme-require-mapping.json
 
 # Generated SCSS from config/sizes.json
 *.generated.scss
+# Claude Code local settings (machine-specific, never deploy)
+.claude/settings.local.json
