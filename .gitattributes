@@ -1,0 +1,13 @@
+# Deploy package = `git archive HEAD` + source/build. Dev/service files below never reach the server (they were publicly served).
+.claude export-ignore
+.github export-ignore
+.gitignore export-ignore
+.gitattributes export-ignore
+*.md export-ignore
+package.json export-ignore
+pnpm-lock.yaml export-ignore
+bun.lock export-ignore
+tsconfig.json export-ignore
+vite.config.ts export-ignore
+*.scss export-ignore
+*.ts export-ignore
